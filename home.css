@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    font-family: sans-serif;
+}
+.header{
+    background-color: blue;
+    width: 100%;
+    height: 40vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.main-body{
+    background-color: aliceblue; 
+    height: 60vh;
+    margin-left: 160px;
+    margin-right: 160px;
+    
+   
+}
+.button{
+    display: flex; 
+    gap: 100px;
+    position: relative;
+    top: -30px;
+
+
+}
+
+.con1{
+    display: flex;
+    justify-content: space-between;
+    height: 10vh;
+    width: 70%;
+    color: #fff;
+    
+}
+ul{
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    list-style: none;
+  
+}
+ul :last-child{
+    color: #fff;
+}
+li:first-child a{
+    background-color: orangered;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+li:last-child a{
+    background-color:transparent;
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 10px;
+    border: 2px solid;
+    text-decoration: none;
+}
+.con2{
+    background-color: rgb(3, 3, 80);
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    width: 80%;
+    color: #fff;
+    align-items: center;
+    text-align: center;
+    border-radius: 5px;
+    gap: 10px;
+    
+    
+}
+.con-1{
+    background-color: orange;
+    border-radius: 10px ;
+    border: 2px ;
+    font-size: 15px;
+    padding: 10px;
+    align-items: center;
+    color: black;
+}
+.con-2{
+    background-color: #fff;
+    border-radius: 100%;
+    border: 10px;
+    padding: 10px;
+    color: black;
+}
+.body-1{
+    background-color: white;
+    height: 50vh;
+    width: 50%;
+    box-shadow: 0 .5rem 1rem rgb(0, 0, 0, .3);
+    border-radius: 10px;
+}
+.body-2{
+    background-color:white;
+    height: 60vh;
+    width: 50%;
+    box-shadow: 0 .5rem 1rem rgb(0, 0, 0, .3);
+    border-radius: 10px;
+}
+.con-1i{
+    background-color: aliceblue;
+    height: 10vh;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+
+}
+.con-2i{
+    background-color: #fff;
+    height: 40vh;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.con-3i{
+     background-color: blue;
+    height: 10vh;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-size: medium;
+    color: white;
+
+}
+@media screen and (max-width: 923px){
+    .button{
+        flex-direction: column;
+        top: -10px;
+    }
+
+    .body-1{
+        background-color: white;
+        width: 100%;
+    }
+    .body-2{
+        background-color: white;
+        width: 100%;
+    }
+}
+@media screen  and (max-width: 613px){
+          .main-body{
+           margin-left: 5px;
+           margin-right: 5px;
+    }
+    
+}
+
